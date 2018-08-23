@@ -29,4 +29,4 @@ To check if a `Matrix` has been transposed in this way, use the following proper
 ```C#
 bool isTransposed = m.IsTransposed;  // true if the Matrix m is transposed
 ```
-Note that the second method for transposing a `Matrix` actually moves each element to its new location, which is slower, but subsequent operation should have better performance. The resulting `Matrix` is considered to be a 'normal' `Matrix` at this point, so the above call will return `false`.
+Note that the second method for transposing a `Matrix` actually moves each element to its new location, which is slower, but subsequent operations should have better performance. The resulting `Matrix` is considered to be a 'normal' `Matrix` at this point, so the above call will return `false`.
