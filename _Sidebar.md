@@ -2,6 +2,4 @@
 * Getting Started
 * [Reference](https://github.com/michaelmcmullin/csMatrix/wiki/Reference)
   * [Constructors](https://github.com/michaelmcmullin/csMatrix/wiki/Constructors)
-  * Properties
-  * Arithmetic
-  * Transformations
+  * [Accessing Matrix Elements](https://github.com/michaelmcmullin/csMatrix/wiki/Accessing-Matrix-Elements)
