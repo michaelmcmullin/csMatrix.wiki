@@ -2,4 +2,4 @@
 
 # Welcome to the csMatrix wiki!
 
-Sorry there's not much to see right now, but that's going to change soon!
+The intention of these pages is to (eventually) represent a more complete set of documentation than that provided by the README. It's currently in its early stages, but keep an eye on the sidebar, which will display new content as it is written.
