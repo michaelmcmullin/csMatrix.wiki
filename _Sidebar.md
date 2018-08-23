@@ -1,4 +1,5 @@
 * [Home](https://github.com/michaelmcmullin/csMatrix/wiki)
 * [Reference](https://github.com/michaelmcmullin/csMatrix/wiki/Reference)
   * [Constructors](https://github.com/michaelmcmullin/csMatrix/wiki/Constructors)
-  * [Accessing Matrix Elements](https://github.com/michaelmcmullin/csMatrix/wiki/Accessing-Matrix-Elements)
+  * [Accessing Elements](https://github.com/michaelmcmullin/csMatrix/wiki/Accessing-Matrix-Elements)
+  * [Basic Properties](https://github.com/michaelmcmullin/csMatrix/wiki/Basic-Properties)
