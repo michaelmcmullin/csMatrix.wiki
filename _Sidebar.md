@@ -3,3 +3,4 @@
   * [Constructors](https://github.com/michaelmcmullin/csMatrix/wiki/Constructors)
   * [Accessing Elements](https://github.com/michaelmcmullin/csMatrix/wiki/Accessing-Matrix-Elements)
   * [Basic Properties](https://github.com/michaelmcmullin/csMatrix/wiki/Basic-Properties)
+  * [Equality](https://github.com/michaelmcmullin/csMatrix/wiki/Equality)
