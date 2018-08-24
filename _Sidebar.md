@@ -4,3 +4,4 @@
   * [Accessing Elements](https://github.com/michaelmcmullin/csMatrix/wiki/Accessing-Matrix-Elements)
   * [Basic Properties](https://github.com/michaelmcmullin/csMatrix/wiki/Basic-Properties)
   * [Equality](https://github.com/michaelmcmullin/csMatrix/wiki/Equality)
+  * [Comparison](https://github.com/michaelmcmullin/csMatrix/wiki/Comparison)
