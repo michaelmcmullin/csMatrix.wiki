@@ -5,3 +5,5 @@
   * [Basic Properties](https://github.com/michaelmcmullin/csMatrix/wiki/Basic-Properties)
   * [Equality](https://github.com/michaelmcmullin/csMatrix/wiki/Equality)
   * [Comparison](https://github.com/michaelmcmullin/csMatrix/wiki/Comparison)
+  * [Arithmetic](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-Overview)
+    * [Addition](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(addition))
