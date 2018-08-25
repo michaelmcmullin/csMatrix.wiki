@@ -35,7 +35,7 @@ m2.Add(val);
 Console.WriteLine(m1);
 Console.WriteLine(m2);
 ```
-The static `Matrix.Add(Matrix, Matrix)` method is the same as using the addition operator above. In fact, the operator calls the static method under the hood. For completeness, it works as follows:
+The static `Matrix.Add(Matrix, Matrix)` and `Matrix.Add(Matrix, double)` methods are the same as using the addition operator (+) above. In fact, the operator calls the static method under the hood. For completeness, it works as follows:
 ```C#
 Matrix result1 = Matrix.Add(m1, m2);
 Matrix result2 = Matrix.Add(m1, val);
