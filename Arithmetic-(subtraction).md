@@ -1,8 +1,8 @@
 ### Setup
 For each example below, assume the following values are already defined:
 ```C#
-Matrix m1 = new Matrix(new double[,] {{1.0, 2.0, 3.0}, {4.0, 5.0, 6.0}});
-Matrix m2 = new Matrix(new double[,] {{6.0, 5.0, 4.0}, {3.0, 2.0, 1.0}});
+Matrix m1 = new Matrix(new double[,] { { 1.0, 2.0, 3.0 }, { 4.0, 5.0, 6.0 } });
+Matrix m2 = new Matrix(new double[,] { { 6.0, 5.0, 4.0 }, { 3.0, 2.0, 1.0 } });
 Matrix m3 = new Matrix(new double[,] { { 1.0, 2.0 }, { 3.0, 4.0 }, { 5.0, 6.0 } });
 double val = 3.5;
 ```
