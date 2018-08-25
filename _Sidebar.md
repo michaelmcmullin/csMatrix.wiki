@@ -7,3 +7,4 @@
   * [Comparison](https://github.com/michaelmcmullin/csMatrix/wiki/Comparison)
   * [Arithmetic](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-Overview)
     * [Addition](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(addition))
+    * [Subtraction](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(subtraction))
