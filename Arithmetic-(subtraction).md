@@ -35,7 +35,7 @@ m2.Subtract(val);
 Console.WriteLine(m1);
 Console.WriteLine(m2);
 ```
-The static `Matrix.Subtract(Matrix, Matrix)` and  `Matrix.Subtract(Matrix, double)` methods are the same as using the subtraction operator above. In fact, the operator calls the static method under the hood. For completeness, it works as follows:
+The static `Matrix.Subtract(Matrix, Matrix)` and  `Matrix.Subtract(Matrix, double)` methods are the same as using the subtraction operator (-). In fact, the operator calls the static method under the hood. For completeness, it works as follows:
 ```C#
 Matrix result1 = Matrix.Subtract(m1, m2);
 Matrix result2 = Matrix.Subtract(m2, val);
