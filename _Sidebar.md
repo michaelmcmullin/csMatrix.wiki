@@ -9,3 +9,4 @@
     * [Addition](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(addition))
     * [Subtraction](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(subtraction))
     * [Multiplication](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(multiplication))
+    * [Division](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(division))
