@@ -1,18 +1,28 @@
-With a given `Matrix` instance, there are a few methods to populate all the elements. Some only work with square matrices, as indicated below.
+With a given `Matrix` instance, there are a few methods to populate the elements. Some only work with square matrices, as indicated below.
 
 ## All Matrix Instances
 The following methods work with any `Matrix` instance, regardless of dimensions.
 ```C#
 Matrix m = new Matrix(3, 5);
 
+// Change the value of an element using [row, column] indices
+m[0, 0] = 1.4; // Row 0, column 0 (top-left element)
+m[2, 1] = 5.7; // Row 2, column 1
+m[2, 4] = 4.2; // Row 2, column 4 (bottom-right element)
+
+// Change the same elements using a single index (row-wise calculation)
+m[0]  = 1.4; // Row 0, column 0 (top-left element)
+m[6]  = 5.7; // Row 2, column 1
+m[14] = 4.2; // Row 2, column 4 (bottom-right element)
+
 // Fill all Matrix elements with a given double value.
 m.Fill(2.5);
 
 // Fill all Matrix elements with zeros.
-m.Zeros();
+m.Zeros(); // Equivalent of m.Fill(0.0);
 
 // Fill all Matrix elements with ones.
-m.Ones();
+m.Ones();  // Equivalent of m.Fill(1.0);
 
 // Fill all Matrix elements with random values between 0.0 (inclusive) and 1.0 (exclusive).
 m.Rand();
