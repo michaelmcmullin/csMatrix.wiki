@@ -11,3 +11,4 @@
     * [Multiplication](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(multiplication))
     * [Division](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(division))
     * [Asynchronous](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(asynchronous))
+  * [Populate Elements](https://github.com/michaelmcmullin/csMatrix/wiki/Populate-Methods)
