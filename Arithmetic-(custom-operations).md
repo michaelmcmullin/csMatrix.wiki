@@ -66,7 +66,7 @@ Console.WriteLine(test1);
 ```
 
 ## Other Uses
-Note that the `ElementOperation` methods are not restricted to arithmetic operations. Anything that can be expressed as a suitable function will work. For example, to get the `Sin` of each element in a `Matrix`:
+Note that the `ElementOperation` methods are not restricted to arithmetic operations. Anything that can be expressed as a suitable function will work. For example, to get the sine of each element in a `Matrix`:
 
 ```C#
 Matrix m = new Matrix(new double[,] { { 1.0, 2.0, 3.0 }, { 4.0, 5.0, 6.0 } });
