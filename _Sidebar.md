@@ -10,5 +10,6 @@
     * [Subtraction](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(subtraction))
     * [Multiplication](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(multiplication))
     * [Division](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(division))
+    * [Custom Operations](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(custom-operations))
     * [Asynchronous](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(asynchronous))
   * [Populate Elements](https://github.com/michaelmcmullin/csMatrix/wiki/Populate-Methods)
