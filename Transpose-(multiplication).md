@@ -20,3 +20,19 @@ The static equivalent of the above is:
 Matrix m3 = Matrix.MultiplyByTranspose(m1, m2);
 ```
 Both `m1` and `m2` remain unaffected by this call.
+
+## MultiplyByOwnTranspose()
+A special case of the above is multiplying a `Matrix` by the transpose of itself. `csMatrix` provides a `MultiplyByOwnTranspose()` method to handle this:
+```C#
+Matrix m1 = new Matrix(new double[,] { { 1.0, 2.0, 3.0 }, { 4.0, 5.0, 6.0 } });
+m1.MultiplyByOwnTranspose();
+Console.WriteLine(m1);
+
+// OUTPUT:
+// 14.00 32.00
+// 32.00 77.00
+```
+The static version is:
+```C#
+Matrix m2 = Matrix.MultiplyByOwnTranspose(m1);
+```
