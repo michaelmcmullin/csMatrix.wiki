@@ -14,3 +14,4 @@
     * [Asynchronous](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(asynchronous))
   * [Populate Elements](https://github.com/michaelmcmullin/csMatrix/wiki/Populate-Methods)
   * [Transpose](https://github.com/michaelmcmullin/csMatrix/wiki/Transpose)
+    * [Multiplication](https://github.com/michaelmcmullin/csMatrix/wiki/Transpose-(multiplication))
