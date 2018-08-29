@@ -42,3 +42,22 @@ Console.WriteLine(m2);
 // 2.00 5.00
 // 3.00 6.00
 ```
+
+Note that this method mutates the instance its called on and returns a reference to itself, supporting fluent syntax. To leave the original instance untouched, consider using the static version, described next. 
+
+## Matrix.Transpose(Matrix)
+The static version of Transpose returns a new `Matrix` instance. Only one version is supported, where the data has been moved to its final place. In other words, `IsTransposed` will return `false` on the resulting instance.
+
+```C#
+Matrix m1 = new Matrix(new double[,] { { 1.0, 2.0, 3.0 }, { 4.0, 5.0, 6.0 } });
+Matrix m2 = Matrix.Transpose(m1);
+
+Console.WriteLine(m2.IsTransposed);
+Console.WriteLine(m2);
+
+// OUTPUT:
+// False
+// 1.00 4.00
+// 2.00 5.00
+// 3.00 6.00
+```
