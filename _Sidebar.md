@@ -15,3 +15,4 @@
   * [Populate Elements](https://github.com/michaelmcmullin/csMatrix/wiki/Populate-Methods)
   * [Transpose](https://github.com/michaelmcmullin/csMatrix/wiki/Transpose)
     * [Multiplication](https://github.com/michaelmcmullin/csMatrix/wiki/Transpose-(multiplication))
+  * [Inverse](https://github.com/michaelmcmullin/csMatrix/wiki/Inverse)
