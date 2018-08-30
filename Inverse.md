@@ -30,3 +30,8 @@ Console.WriteLine(m2 * m3); // Produces the identity matrix
 // 0.00 0.00 1.00 
 ```
 As usual, the instance method mutates the `Matrix` it's called on, so the code `m1.Inverse()` will change the value of `m1`. Conversely, the static method returns a new `Matrix`, so the code `Matrix.Inverse(m1)` will leave `m1` unchanged.
+
+## Exceptions
+The `Inverse` method explicitly throws two exceptions:
+* `InvalidMatrixDimensionsException` is thrown when the `Matrix` is not square.
+* `NonInvertibleMatrixException ` is thrown when the `Matrix` is square, but not invertible.
