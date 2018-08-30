@@ -35,3 +35,11 @@ As usual, the instance method mutates the `Matrix` it's called on, so the code `
 The `Inverse` method explicitly throws two exceptions:
 * `InvalidMatrixDimensionsException` is thrown when the `Matrix` is not square.
 * `NonInvertibleMatrixException ` is thrown when the `Matrix` is square, but not invertible.
+Both exceptions are demonstrated in the following example:
+```C#
+Matrix m1 = new Matrix(3, 5);
+Matrix m2 = new Matrix(3);
+
+m1.Inverse(); // InvalidMatrixDimensionsException
+m2.Inverse(); // NonInvertibleMatrixException
+```
