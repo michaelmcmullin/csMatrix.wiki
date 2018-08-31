@@ -90,3 +90,23 @@ Matrix m2 = Matrix.AddColumns(m1, 0, 2, 9.99);
 Console.WriteLine(m2);
 ```
 After this call, `m2` stores the result of adding two columns to the beginning of `m1`, but `m1` retains its original value.
+
+## Removing
+### RemoveRows methods
+Removing rows from a `Matrix` requires the zero-based index of the first row to remove, and a count of how many rows. For example, to remove the first two rows:
+```C#
+Matrix m1 = new Matrix(new double[,] { { 1.0, 2.0, 3.0 }, { 4.0, 5.0, 6.0 }, { 7.0, 8.0, 9.0 } });
+m1.RemoveRows(0, 2); // Removes the first two rows
+Console.WriteLine(m1);
+
+// OUTPUT:
+// 7.00 8.00 9.00
+```
+
+The static version stores the result in a new `Matrix` as usual, leaving the original untouched:
+```C#
+Matrix m1 = new Matrix(new double[,] { { 1.0, 2.0, 3.0 }, { 4.0, 5.0, 6.0 }, { 7.0, 8.0, 9.0 } });
+Matrix m2 = Matrix.RemoveRows(m1, 0, 2); // Removes the first two rows
+Console.WriteLine(m2);
+```
+Both versions will throw exceptions if attempting to remove non-existant rows, or if the number of rows to remove exceeds the number of rows in the `Matrix`.
