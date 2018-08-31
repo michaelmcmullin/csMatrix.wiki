@@ -95,7 +95,10 @@ After this call, `m2` stores the result of adding two columns to the beginning o
 ### RemoveRows methods
 Removing rows from a `Matrix` requires the zero-based index of the first row to remove, and a count of how many rows. For example, to remove the first two rows:
 ```C#
-Matrix m1 = new Matrix(new double[,] { { 1.0, 2.0, 3.0 }, { 4.0, 5.0, 6.0 }, { 7.0, 8.0, 9.0 } });
+Matrix m1 = new Matrix(new double[,] {
+                      { 1.0, 2.0, 3.0 },
+                      { 4.0, 5.0, 6.0 },
+                      { 7.0, 8.0, 9.0 } });
 m1.RemoveRows(0, 2); // Removes the first two rows
 Console.WriteLine(m1);
 
@@ -105,8 +108,38 @@ Console.WriteLine(m1);
 
 The static version stores the result in a new `Matrix` as usual, leaving the original untouched:
 ```C#
-Matrix m1 = new Matrix(new double[,] { { 1.0, 2.0, 3.0 }, { 4.0, 5.0, 6.0 }, { 7.0, 8.0, 9.0 } });
+Matrix m1 = new Matrix(new double[,] {
+                      { 1.0, 2.0, 3.0 },
+                      { 4.0, 5.0, 6.0 },
+                      { 7.0, 8.0, 9.0 } });
 Matrix m2 = Matrix.RemoveRows(m1, 0, 2); // Removes the first two rows
 Console.WriteLine(m2);
 ```
-Both versions will throw exceptions if attempting to remove non-existant rows, or if the number of rows to remove exceeds the number of rows in the `Matrix`.
+Both versions will throw exceptions if attempting to remove non-existent rows, or if the number of rows to remove exceeds the number of rows in the `Matrix`.
+
+### RemoveColumns methods
+Removing rows from a `Matrix` requires the zero-based index of the first row to remove, and a count of how many rows. For example, to remove the first two rows:
+```C#
+Matrix m1 = new Matrix(new double[,] {
+                      { 1.0, 2.0, 3.0 },
+                      { 4.0, 5.0, 6.0 },
+                      { 7.0, 8.0, 9.0 } });
+m1.RemoveColumns(0, 2); // Removes the first two columns
+Console.WriteLine(m1);
+
+// OUTPUT:
+// 3.00 
+// 6.00 
+// 9.00
+```
+
+The static version stores the result in a new `Matrix` as usual, leaving the original untouched:
+```C#
+Matrix m1 = new Matrix(new double[,] {
+                      { 1.0, 2.0, 3.0 },
+                      { 4.0, 5.0, 6.0 },
+                      { 7.0, 8.0, 9.0 } });
+Matrix m2 = Matrix.RemoveColumns(m1, 0, 2); // Removes the first two columns
+Console.WriteLine(m2);
+```
+Both versions will throw exceptions if attempting to remove non-existent columns, or if the number of columns to remove exceeds the number of columns in the `Matrix`.
