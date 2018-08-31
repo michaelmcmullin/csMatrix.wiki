@@ -1,4 +1,4 @@
-`csMatrix` supports several methods for manipulating rows and columns in a `Matrix`: swapping, adding and removing.
+`csMatrix` supports several methods for manipulating rows and columns in a `Matrix`: [swapping](#swapping), [adding](#adding) and [removing](#removing).
 
 ## Swapping
 ### SwapRows methods
