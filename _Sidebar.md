@@ -17,3 +17,4 @@
     * [Multiplication](https://github.com/michaelmcmullin/csMatrix/wiki/Transpose-(multiplication))
   * [Inverse](https://github.com/michaelmcmullin/csMatrix/wiki/Inverse)
   * [Row/Column Operations](https://github.com/michaelmcmullin/csMatrix/wiki/Row-Column-Operations)
+  * [Extraction](https://github.com/michaelmcmullin/csMatrix/wiki/Extraction)
