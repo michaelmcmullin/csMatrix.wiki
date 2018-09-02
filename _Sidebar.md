@@ -18,3 +18,4 @@
   * [Inverse](https://github.com/michaelmcmullin/csMatrix/wiki/Inverse)
   * [Row/Column Operations](https://github.com/michaelmcmullin/csMatrix/wiki/Row-Column-Operations)
   * [Extraction](https://github.com/michaelmcmullin/csMatrix/wiki/Extraction)
+  * [Joining](https://github.com/michaelmcmullin/csMatrix/wiki/Joining)
