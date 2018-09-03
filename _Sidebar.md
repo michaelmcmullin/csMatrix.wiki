@@ -19,3 +19,4 @@
   * [Row/Column Operations](https://github.com/michaelmcmullin/csMatrix/wiki/Row-Column-Operations)
   * [Extraction](https://github.com/michaelmcmullin/csMatrix/wiki/Extraction)
   * [Joining](https://github.com/michaelmcmullin/csMatrix/wiki/Joining)
+  * [Reduction](https://github.com/michaelmcmullin/csMatrix/wiki/Reduction)
