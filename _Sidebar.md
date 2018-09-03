@@ -8,6 +8,7 @@
   * [Arithmetic](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-Overview)
     * [Addition](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(addition))
     * [Subtraction](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(subtraction))
+    * [Negation](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(negation))
     * [Multiplication](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(multiplication))
     * [Division](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(division))
     * [Custom Operations](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(custom-operations))
