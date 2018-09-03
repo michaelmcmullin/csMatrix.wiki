@@ -47,4 +47,34 @@ Matrix m3 = Matrix.ReduceDimension(m1, MatrixDimension.Rows, (x, y) => x + y);
 `ReduceDimension` does not throw any specific exceptions, and because a `Matrix` instance stores its elements as `double` values, even an expression like `(x, y) => x / y` will not throw a `DivideByZeroException` if any element is zero.
 
 ## Statistical Reduction
-Statistical reduction uses the `StatisticalReduce(MatrixDimension dimension, Func<Matrix, double> op)` method.
+Statistical reduction uses the `StatisticalReduce(MatrixDimension dimension, Func<Matrix, double> op)` method. Whereas the `ReduceDimension` method runs a custom expression on individual elements along a row or column, `StatisticalReduce` runs an expression on an *entire* row or column. This allows us to, say, get the average value of each column:
+
+```C#
+using System.Linq;
+// ...
+Matrix m1 = new Matrix(new double[,] { { 1.0, 2.0, 3.0 }, { 4.0, 5.0, 6.0 } });
+m1.StatisticalReduce(MatrixDimension.Columns, (x) => x.Data.Average());
+Console.WriteLine(m1);
+
+// OUTPUT:
+// 2.50 3.50 4.50
+```
+In the lambda expression above, `x` is a `Matrix` representing an individual column from `m1`. `Data` is a single-dimensional array representing all the elements from a `Matrix`, and in this case, we're using the Linq extension method `Average` as a simple way of calculating the average from each column.
+
+If you wanted to write your own method, rather than relying on Linq, you just need a method that takes a single `Matrix` argument, and returns a double:
+```C#
+public static double Avg(Matrix m)
+{
+    double result = 0.0;
+    foreach (double element in m)
+    {
+        result += element;
+    }
+    return result / m.Size;
+}
+```
+Now this custom method can be used as follows:
+```C#
+m1.StatisticalReduce(MatrixDimension.Columns, (x) => Avg(x));
+```
+You can use this pattern to create complex reductions of `Matrix` data.
