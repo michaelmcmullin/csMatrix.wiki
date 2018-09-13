@@ -13,7 +13,7 @@
     * [Multiplication](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(multiplication))
     * [Division](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(division))
     * [Custom Operations](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(custom-operations))
-    * [Asynchronous](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(asynchronous))
+    * [Parallel](https://github.com/michaelmcmullin/csMatrix/wiki/Arithmetic-(parallel))
   * [Populate Elements](https://github.com/michaelmcmullin/csMatrix/wiki/Populate-Methods)
   * [Transpose](https://github.com/michaelmcmullin/csMatrix/wiki/Transpose)
     * [Multiplication](https://github.com/michaelmcmullin/csMatrix/wiki/Transpose-(multiplication))
