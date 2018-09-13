@@ -17,6 +17,7 @@
   * [Populate Elements](https://github.com/michaelmcmullin/csMatrix/wiki/Populate-Methods)
   * [Transpose](https://github.com/michaelmcmullin/csMatrix/wiki/Transpose)
     * [Multiplication](https://github.com/michaelmcmullin/csMatrix/wiki/Transpose-(multiplication))
+    * [Parallel](https://github.com/michaelmcmullin/csMatrix/wiki/Transpose-(parallel))
   * [Inverse](https://github.com/michaelmcmullin/csMatrix/wiki/Inverse)
   * [Row/Column Operations](https://github.com/michaelmcmullin/csMatrix/wiki/Row-Column-Operations)
   * [Extraction](https://github.com/michaelmcmullin/csMatrix/wiki/Extraction)
