@@ -26,6 +26,16 @@ Console.WriteLine(result);
 // 2.50 1.50 0.50
 // -0.50 -1.50 -2.50
 ```
+Subtracting a `Matrix` from a `double` subtracts each element within the `Matrix` from the value.
+```C#
+Matrix result = val - m2;
+Console.WriteLine(result);
+
+// Output:
+// -2.50 -1.50 -0.50
+// 0.50 1.50 2.50
+```
+
 Mutating a `Matrix` using subtraction requires the `Subtract` instance method. The following code will output the same result as the examples above, but `m1` and `m2` will be updated with the new values.
 ```C#
 m1.Subtract(m2);
